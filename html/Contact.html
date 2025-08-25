@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTELEC - Contact</title>
+    <link rel="stylesheet" href="../css/style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img src="../../images/logo.png" alt="AUTELEC" class="logo" /></a>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Actualités.html">Actualités</a></li>
+        <li class="dropdown">
+          <a href="#">Activités</a>
+          <ul class="dropdown-menu">
+            <li><a href="Activité/Autom_1.html">Automatisme</a></li>
+            <li><a href="Activité/ElecIndus_1.html">Électricité Industrielle</a></li>
+            <li><a href="Activité/EnerSol_1.html">Énergie Solaire</a></li>
+            <li><a href="Activité/TraitEaux_1.html">Traitement des Eaux</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="Service/Distrib.html">Distribution</a></li>
+            <li><a href="Service/Ingen.html">Ingénierie</a></li>
+            <li><a href="Service/Realis.html">Réalisation</a></li>
+            <li><a href="Service/Maint.html">Maintenance</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="Produits.html">Produits</a>
+          <ul class="dropdown-menu">
+            <li><a href="Produits/Variateurs.html">Variateurs Solaires</a></li>
+            <li><a href="Produits/Panneaux.html">Panneaux Solaires</a></li>
+            <li><a href="Produits/OnduleursOn.html">Onduleurs On-Grid</a></li>
+            <li><a href="Produits/OnduleursOff.html">Onduleurs Off-Grid</a></li>
+            <li><a href="Produits/Coffrets.html">Coffrets/Armoires</a></li>
+            <li><a href="Produits/Accessoires.html">Accessoires</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Réalisations</a>
+          <ul class="dropdown-menu">
+            <li><a href="Réalisation/Autom_2.html">Automatisme</a></li>
+            <li><a href="Réalisation/ElecIndus_2.html">Électricité Industrielle</a></li>
+            <li><a href="Réalisation/EnerSol_2.html">Énergie Solaire</a></li>
+            <li><a href="Réalisation/TraitEaux_2.html">Traitement des Eaux</a></li>
+          </ul>
+        </li>
+        <li><a href="Contact.html">Contact</a></li>
+        <span style="margin-left: 30px;"></span>
+        <li><a href="Recherche.html"><span class="material-icons search-icon">search</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+      <div class="hero-content"></div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container contact-container">
+      <div class="contact-info">
+          <h2>Pour obtenir plus d’informations, n’hésitez pas à nous contacter</h2>
+    
+          <div class="info-block">
+            <img src="../../images/address-60.png" alt="Adresse">
+            <div>
+              <strong>Adresse</strong>
+              <p>N°12 Res Fatima Zahra Rue Ibnou Adara Al Mourrakouchi <br> Hay Mohammadi – 20570 Casablanca</p>
+            </div>
+          </div>
+    
+          <div class="info-block">
+            <img src="../../images/phone-call.png" alt="Téléphone">
+            <div>
+              <strong>Phone</strong>
+              <p>+(212) 522-708-288</p>
+            </div>
+          </div>
+  
+          <div class="info-block">
+            <img src="../../images/imageEmail.png" alt="Email">
+            <div>
+              <strong>E-mail</strong>
+              <p>autelec@autelec.ma</p>
+            </div>
+          </div>
+
+          <br>
+
+          <div class="map-container">
+            <h2>Notre localisation</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.760365290631!2d-7.574952025662064!3d33.58557064223011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cb56e458ff61%3A0xdfbeef924e5e9bab!2sAUTELEC%20Maroc!5e0!3m2!1sfr!2sma!4v1751884643848!5m2!1sfr!2sma" 
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+      </div>
+
+
+  
+      <div class="contact-form">
+          <h2>Contactez-nous</h2>
+          <form action="enregistrer.php" method="POST">
+        
+              <input type="text" name="nom" placeholder="Nom et prénom" required>
+              <input type="email" name="email" placeholder="Email" required>
+              <input type="text" name="telephone" placeholder="Téléphone" pattern="\d{10}" maxlength="10" required>
+
+              <p><strong>J’ai besoin d’un service de :</strong></p>
+              <label><input type="checkbox" name="service[]" value="Distribution"> Distribution</label>
+              <label><input type="checkbox" name="service[]" value="Ingénierie"> Ingénierie</label>
+              <label><input type="checkbox" name="service[]" value="Réalisation"> Réalisation</label>
+              <label><input type="checkbox" name="service[]" value="Maintenance"> Maintenance</label>
+              <label><input type="checkbox" name="service[]" value="Autre"> Autre</label>
+        
+              <p><strong>Pour un projet en :</strong></p>
+              <label><input type="checkbox" name="projet[]" value="Automatisme"> Automatisme</label>
+              <label><input type="checkbox" name="projet[]" value="Électricité industrielle"> Électricité industrielle</label>
+              <label><input type="checkbox" name="projet[]" value="Énergie solaire"> Énergie solaire</label>
+              <label><input type="checkbox" name="projet[]" value="Traitement des eaux"> Traitement des eaux</label>
+
+              <textarea name="message" placeholder="Votre message..." rows="5" required></textarea>
+        
+              <button type="submit" class="btn">Envoyer</button>
+          </form>
+      </div>
+        
+    </div>
+  </section>
+        
+  <footer>
+    <div class="container">
+      <div class="left-footer">
+        <p>&copy; 2025 AUTELEC – Tous droits réservés</p>
+      </div>
+
+      <div class="right-footer">
+        <a href="https://www.facebook.com/autelec.ma/"><img src="../../images/facebook.png" alt="facebook"></a>
+        <a href="https://x.com/autelecsarl?lang=en"><img src="../../images/twitter.png" alt="twitter"></a>
+        <a href="https://www.linkedin.com/company/autelec"><img src="../../images/linkedin.png" alt="linkedin"></a>
+        <a href="https://www.youtube.com/@autelecinfo7644"><img src="../../images/youtube.png" alt="youtube"></a>
+        <a href="https://web.whatsapp.com/send?phone=212662072980&text=Bonjour%20!"><img src="../../images/sociale.png" alt="whatsapp"></a>
+        <a href="https://www.instagram.com/autelecmaroc/"><img src="../../images/instagram.png" alt="instagram"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script2.js"></script>
+</body>
+</html>
